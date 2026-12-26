@@ -1,0 +1,11 @@
+{
+	"Id" : "Consenter",
+	"Name" : "Consenter",
+	"Author" : "Dolly",
+	"Description" : "利用規約に同意し続ける限りタスクを進められるクルーメイト役職「同意者(Consenter)」を追加します。",
+	"Version" : "1.0",
+	"Build" : 0,
+	"Dependency" : [
+	],
+	"Hidden" : False
+}
